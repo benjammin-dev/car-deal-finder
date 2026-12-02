@@ -1,0 +1,9 @@
+source,source_id,vin,year,make,model,trim,mileage,price,zip_code,seller_type,url,description
+manual,m-001,,2016,Toyota,RAV4,XLE,98000,15900,98011,dealer,,"SAMPLE DATA. Clean title, one owner, full service records. New tires last year."
+manual,m-002,,2015,Honda,CR-V,EX,121000,12400,98021,private,,"SAMPLE DATA. Runs great. Minor fender bender in 2019, repaired at a body shop. Selling because I bought a truck."
+manual,m-003,,2017,Toyota,RAV4,LE,74000,17200,98034,dealer,,"SAMPLE DATA. Certified pre-owned. Backup camera, Bluetooth. No accidents reported."
+manual,m-004,,2014,Honda,CR-V,LX,140000,8900,98012,private,,"SAMPLE DATA. Rebuilt title. Needs AC work. Sold as-is, cash only."
+manual,m-005,,2018,Honda,CR-V,EX-L,61000,21500,98052,dealer,,"SAMPLE DATA. Leather, sunroof, AWD. Clean history."
+manual,m-006,,2013,Toyota,RAV4,Limited,132000,10500,98036,private,,"SAMPLE DATA. Check engine light on, probably just an O2 sensor. Otherwise solid."
+manual,m-007,,2019,Toyota,RAV4,XLE AWD,48000,24900,98004,dealer,,"SAMPLE DATA. One owner, dealer maintained. Remaining factory warranty."
+manual,m-008,,2016,Honda,CR-V,SE,105000,13800,98028,private,,"SAMPLE DATA. Salvage title from flood. Runs and drives. Priced to sell."
